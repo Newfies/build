@@ -1,0 +1,14 @@
+@font-face {
+  font-family: "HelveticaRounded";
+  src: url("res/fonts/helvetica-rounded-bold.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: "HelveticaRounded", sans-serif;
+}
+
+.display {
+    font-size: 7.5em;
+}
